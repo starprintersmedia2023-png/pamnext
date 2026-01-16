@@ -1,0 +1,4 @@
+datasource db {
+  provider = "sqlite" // or your provider
+  url      = env("DATABASE_URL", "file:./dev.db")
+}
